@@ -307,6 +307,42 @@
             padding: 10px 15px;
             font-style: italic;
         }
+        .material-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .material-links .btn {
+            border-radius: 20px;
+            padding: 4px 14px;
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+        .material-links .btn i {
+            margin-right: 4px;
+        }
+        .material-links .btn.disabled {
+            opacity: 0.55;
+            pointer-events: none;
+        }
+        .materials-note {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 18px;
+            text-align: center;
+        }
+        .license-note {
+            font-size: 0.82rem;
+            color: #777;
+            line-height: 1.5;
+            max-width: 760px;
+            margin: 14px auto 0;
+            text-align: center;
+        }
+        .license-note a {
+            color: var(--accent-color);
+        }
 
         /* --- Footer --- */
         footer {
@@ -346,8 +382,8 @@
             <a href="https://cvpr.thecvf.com/Conferences/2026/Tutorials" class="conf-badge" target="_blank" rel="noopener">CVPR 2026 Tutorial • <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Colorado Convention Center, Room 201 • June 3, 9 am - 12 pm</a>
             <h1 class="tutorial-title">Accelerated Diffusion Models:<br>From Theory to Interactive World Models</h1>
             <div class="hero-buttons mt-4">
-                <a href="#" class="btn btn-outline-primary"><i class="fas fa-file-pdf"></i> Slides (Coming Soon)</a>
-                <a href="https://github.com/NVlabs/FastGen" class="btn btn-dark" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repository</a>
+                <a href="#schedule" class="btn btn-outline-primary"><i class="fas fa-photo-film"></i> Slides</a>
+                <a href="https://github.com/NVlabs/FastGen" class="btn btn-outline-dark" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repository</a>
             </div>
         </div>
     </header>
@@ -439,7 +475,11 @@
                                 <td class="topic-col">
                                     <strong>General Paradigms to Accelerating Diffusion Models </strong><br>
                                     <small class="text-muted">Covering advanced differential equation solvers, low-dimensional latent
-                                        diffusions, improved noising processes, and architecture-based accelerations.</small><br>
+                                        diffusions, improved noising processes, and architecture-based accelerations.</small>
+                                    <div class="material-links">
+                                        <a class="btn btn-outline-danger material-yt" data-yt="part1" href="#" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Video (slides only, recording available soon)</a>
+                                        <a class="btn btn-outline-secondary" href="https://docs.google.com/presentation/d/12yNHNpgV60KTyByXeONiXHFHQbgFK4vl/preview" target="_blank" rel="noopener"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                                    </div>
                                 </td>
                                 <td class="speaker-col">Arash Vahdat</td>
                             </tr>
@@ -450,7 +490,12 @@
                                 <td class="time-col">10:00-10:50 am</td>
                                 <td class="topic-col">
                                     <strong>Accelerating Diffusion Models with Step Distillation </strong><br>
-                                    <small class="text-muted">Covering trajectory-based distillation approaches (such as knowledge distillation, consistency models, and flow maps) and distribution distillation methods (such as adversarial distillation and variational score distillation).</small><br>
+                                    <small class="text-muted">Covering trajectory-based distillation approaches (such as knowledge distillation, consistency models, and flow maps) and distribution distillation methods (such as adversarial distillation and variational score distillation).</small>
+                                    <div class="material-links">
+                                        <a class="btn btn-outline-danger material-yt" data-yt="part2" href="#" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Video (slides only, recording available soon)</a>
+                                        <a class="btn btn-outline-secondary" href="https://drive.google.com/file/d/1ALmDXjifgsShLN_jZoLYJXabRKniiNsO/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                                        <a class="btn btn-outline-primary" href="slides/Part2_CVPR_Tutorial_Accelerated_Diffusions/index.html" target="_blank" rel="noopener"><i class="fas fa-play-circle"></i> Play in Browser</a>
+                                    </div>
                                 </td>
                                 <td class="speaker-col">Julius Berner</td>
                             </tr>
@@ -461,12 +506,18 @@
                                 <td class="time-col">11:00-11:50 am</td>
                                 <td class="topic-col">
                                     <strong>From Images to Interactive World Models </strong><br>
-                                    <small class="text-muted">Covering key challenges in video-based interactive world models (such as real-time sampling, long-context memory, and block-wise causal generation) and representative approaches (such as CausVid, Self-Forcing, and APT2).</small><br>
+                                    <small class="text-muted">Covering key challenges in video-based interactive world models (such as real-time sampling, long-context memory, and block-wise causal generation) and representative approaches (such as CausVid, Self-Forcing, and APT2).</small>
+                                    <div class="material-links">
+                                        <a class="btn btn-outline-danger material-yt" data-yt="part3" href="#" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Video (slides only, recording available soon)</a>
+                                        <a class="btn btn-outline-secondary" href="https://drive.google.com/file/d/1PZs4UkbAI_J7SeqSWEyRIILqSjiYv3G4/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-powerpoint"></i> Slides</a>
+                                        <a class="btn btn-outline-primary" href="slides/Part3_CVPR_Tutorial_Accelerated_Diffusions/index.html" target="_blank" rel="noopener"><i class="fas fa-play-circle"></i> Play in Browser</a>
+                                    </div>
                                 </td>
                                 <td class="speaker-col">Weili Nie</td>
                             </tr>
                         </tbody>
                     </table>
+                    <p class="license-note">Except for external figures and videos which retain their original copyright and require separate permission for reuse, the presentations are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, allowing you to freely use, share, and adapt the material for any purpose, including research, provided proper attribution is given.</p>
                 </div>
             </div>
         </div>
@@ -480,5 +531,24 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Paste the YouTube URLs here once the videos are uploaded. Leave a value empty to show "Coming soon". -->
+    <script>
+        const YOUTUBE_LINKS = {
+            part1: "https://youtu.be/SZELWaGotsI",
+            part2: "https://youtu.be/ZNyKAF-elFc",
+            part3: "https://youtu.be/VzqEMnH4-5w",
+        };
+        document.querySelectorAll(".material-yt").forEach(function (el) {
+            const url = YOUTUBE_LINKS[el.dataset.yt];
+            if (url) {
+                el.href = url;
+            } else {
+                el.classList.add("disabled");
+                el.setAttribute("aria-disabled", "true");
+                el.innerHTML = '<i class="fab fa-youtube"></i> Video (Coming Soon)';
+            }
+        });
+    </script>
 </body>
 </html>
